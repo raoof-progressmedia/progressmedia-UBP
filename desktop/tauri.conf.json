@@ -1,0 +1,12 @@
+{
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "devPath": "../frontend/.next",
+    "distDir": "../frontend/out"
+  },
+  "package": {
+    "productName": "UniversalBoilerplate",
+    "version": "1.0.0"
+  }
+}
